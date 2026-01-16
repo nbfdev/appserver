@@ -1,0 +1,13 @@
+{
+    "version": "v2.1.0",
+    "releaseDate": "2026-01-20",
+    "changelog": [
+        "เพิ่มระบบ Import/Export SQL",
+        "ปรับปรุง UI ให้สวยขึ้น",
+        "แก้ไข Bug ต่างๆ",
+        "เพิ่ม Welcome Modal",
+        "เพิ่มระบบแจ้งเตือนอัพเดท"
+    ],
+    "downloadUrl": "https://github.com/wasxpok3/nsserver-pro/releases/latest",
+    "minVersion": "2.0.0"
+}
